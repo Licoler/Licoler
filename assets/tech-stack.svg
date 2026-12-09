@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 268" role="img" aria-labelledby="title desc">
+  <title id="title">Confirmed technology stack</title>
+  <desc id="desc">Languages, frameworks, runtimes, databases, and tools found in Licoler's public repositories.</desc>
+  <rect x="1" y="1" width="1038" height="266" rx="16" fill="#090f10" stroke="#24413a" stroke-width="2"/>
+  <path d="M24 49h992" stroke="#19352e"/>
+  <text x="28" y="33" fill="#42e0aa" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="1.5">STACK INDEX / VERIFIED IN PUBLIC REPOSITORIES</text>
+
+  <text x="30" y="82" fill="#73968a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="1.3">LANGUAGES</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#d5ebe2">
+    <g><rect x="150" y="61" width="82" height="32" rx="6" fill="#10231d" stroke="#286c51"/><text x="191" y="82" text-anchor="middle">Swift</text></g>
+    <g><rect x="240" y="61" width="112" height="32" rx="6" fill="#10231d" stroke="#286c51"/><text x="296" y="82" text-anchor="middle">JavaScript</text></g>
+    <g><rect x="360" y="61" width="114" height="32" rx="6" fill="#10231d" stroke="#286c51"/><text x="417" y="82" text-anchor="middle">TypeScript</text></g>
+    <g><rect x="482" y="61" width="92" height="32" rx="6" fill="#10231d" stroke="#286c51"/><text x="528" y="82" text-anchor="middle">Python</text></g>
+    <g><rect x="582" y="61" width="70" height="32" rx="6" fill="#10231d" stroke="#286c51"/><text x="617" y="82" text-anchor="middle">HTML</text></g>
+    <g><rect x="660" y="61" width="64" height="32" rx="6" fill="#10231d" stroke="#286c51"/><text x="692" y="82" text-anchor="middle">CSS</text></g>
+    <g><rect x="732" y="61" width="70" height="32" rx="6" fill="#10231d" stroke="#286c51"/><text x="767" y="82" text-anchor="middle">SCSS</text></g>
+  </g>
+
+  <text x="30" y="132" fill="#73968a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="1.3">FRAMEWORKS / RUNTIMES</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#d5ebe2">
+    <g><rect x="230" y="111" width="78" height="32" rx="6" fill="#0e2021" stroke="#247a76"/><text x="269" y="132" text-anchor="middle">UIKit</text></g>
+    <g><rect x="316" y="111" width="94" height="32" rx="6" fill="#0e2021" stroke="#247a76"/><text x="363" y="132" text-anchor="middle">SwiftUI</text></g>
+    <g><rect x="418" y="111" width="84" height="32" rx="6" fill="#0e2021" stroke="#247a76"/><text x="460" y="132" text-anchor="middle">Vapor</text></g>
+    <g><rect x="510" y="111" width="92" height="32" rx="6" fill="#0e2021" stroke="#247a76"/><text x="556" y="132" text-anchor="middle">Node.js</text></g>
+    <g><rect x="610" y="111" width="90" height="32" rx="6" fill="#0e2021" stroke="#247a76"/><text x="655" y="132" text-anchor="middle">Express</text></g>
+  </g>
+
+  <text x="30" y="182" fill="#73968a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="1.3">DATA / TESTS / APPLE</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#d5ebe2">
+    <g><rect x="190" y="161" width="114" height="32" rx="6" fill="#101b26" stroke="#276785"/><text x="247" y="182" text-anchor="middle">PostgreSQL</text></g>
+    <g><rect x="312" y="161" width="108" height="32" rx="6" fill="#101b26" stroke="#276785"/><text x="366" y="182" text-anchor="middle">Playwright</text></g>
+    <g><rect x="428" y="161" width="78" height="32" rx="6" fill="#101b26" stroke="#276785"/><text x="467" y="182" text-anchor="middle">XCTest</text></g>
+    <g><rect x="514" y="161" width="106" height="32" rx="6" fill="#101b26" stroke="#276785"/><text x="567" y="182" text-anchor="middle">WidgetKit</text></g>
+    <g><rect x="628" y="161" width="90" height="32" rx="6" fill="#101b26" stroke="#276785"/><text x="673" y="182" text-anchor="middle">Combine</text></g>
+  </g>
+  <path d="M28 220h984" stroke="#19352e"/>
+  <text x="30" y="247" fill="#496b61" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">$ stack --extend with the next verified project</text>
+</svg>

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 180" role="img" aria-labelledby="t d">
-  <title id="t">Profile cards will appear here</title><desc id="d">Run Refresh Profile Visuals in the Actions tab to generate profile cards.</desc>
+  <title id="t">Profile cards pending first workflow run</title><desc id="d">No profile statistics are shown yet. Run Refresh Profile Visuals to generate real cards.</desc>
   <rect width="920" height="180" rx="14" fill="#0d1117" stroke="#253438"/>
   <text x="32" y="54" fill="#4cf2b0" font-family="monospace" font-size="14">$ profile-cards --render</text>
-  <text x="32" y="98" fill="#d7e6e2" font-family="monospace" font-size="22">Profile cards are queued for generation.</text>
-  <text x="32" y="132" fill="#809393" font-family="monospace" font-size="14">Run the workflow once to replace this preview card.</text>
+  <text x="32" y="98" fill="#d7e6e2" font-family="monospace" font-size="22">PROFILE DATA PENDING</text>
+  <text x="32" y="132" fill="#809393" font-family="monospace" font-size="14">No account values shown · Run Refresh Profile Visuals in Actions</text>
 </svg>

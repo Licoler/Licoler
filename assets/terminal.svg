@@ -1,32 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 310" role="img" aria-labelledby="title desc">
-  <title id="title">Licoler — Personal Developer Hub</title>
-  <desc id="desc">A dark terminal window with a welcome message and a universal introduction to Licoler's projects.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
+  <title id="title">LICOLER — SYSTEM ONLINE</title>
+  <desc id="desc">Animated cyber terminal header with a typewriter command and developer profile status.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#10191b"/>
-      <stop offset="1" stop-color="#090d10"/>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#081310"/>
+      <stop offset=".55" stop-color="#080d10"/>
+      <stop offset="1" stop-color="#081117"/>
     </linearGradient>
-    <linearGradient id="line" x1="0" x2="1">
-      <stop stop-color="#4cf2b0" stop-opacity=".85"/>
-      <stop offset="1" stop-color="#31c9d6" stop-opacity=".25"/>
+    <linearGradient id="edge" x1="0" x2="1">
+      <stop stop-color="#31e6a4"/>
+      <stop offset=".55" stop-color="#24c9b8"/>
+      <stop offset="1" stop-color="#31c9d6" stop-opacity=".35"/>
     </linearGradient>
-    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="5" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#15302b" stroke-width=".7" opacity=".48"/>
+    </pattern>
+    <clipPath id="typed" clipPathUnits="userSpaceOnUse">
+      <rect x="455" y="286" width="0" height="30">
+        <animate attributeName="width" values="0;500;500;0;0" keyTimes="0;.42;.68;.98;1" dur="8s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
   </defs>
-  <rect x="1" y="1" width="1078" height="308" rx="18" fill="url(#bg)" stroke="#26383b" stroke-width="2"/>
-  <path d="M2 61h1076" stroke="#243437"/>
-  <circle cx="29" cy="31" r="6" fill="#ff6c67"/>
-  <circle cx="51" cy="31" r="6" fill="#ffc85a"/>
-  <circle cx="73" cy="31" r="6" fill="#4cf2b0"/>
-  <text x="540" y="37" text-anchor="middle" fill="#71878a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="1.4">LICOLER / PROFILE README</text>
+  <rect x="1" y="1" width="1198" height="428" rx="20" fill="url(#screen)" stroke="#1c3934" stroke-width="2"/>
+  <rect x="2" y="2" width="1196" height="426" rx="19" fill="url(#grid)" opacity=".62"/>
+  <path d="M2 64h1196" stroke="#1c3934"/>
+  <path d="M2 64h395" stroke="url(#edge)" stroke-width="2"/>
+  <circle cx="31" cy="33" r="6" fill="#ff6b70"/>
+  <circle cx="54" cy="33" r="6" fill="#f2bd55"/>
+  <circle cx="77" cy="33" r="6" fill="#33e6a5"/>
+  <text x="110" y="39" fill="#77918a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="1.5">LICOLER@DEV-HUB: ~</text>
+  <circle cx="1010" cy="33" r="5" fill="#36efaa">
+    <animate attributeName="opacity" values="1;.35;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="1027" y="39" fill="#54efb2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="1.2">SYSTEM ONLINE</text>
 
-  <text x="64" y="108" fill="#4cf2b0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">$ ./welcome.sh --profile</text>
-  <text x="64" y="163" fill="#e1f0ec" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="38" font-weight="700" letter-spacing="-1">Hello, I'm <tspan fill="#54f0b6" filter="url(#glow)">Licoler</tspan><tspan fill="#54f0b6">_</tspan></text>
-  <text x="66" y="198" fill="#a6b9b7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">Personal Developer Hub</text>
-  <path d="M64 220h952" stroke="url(#line)" stroke-width="1"/>
-  <text x="64" y="252" fill="#42d9c3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">&gt; learning across stacks  /  building projects  /  exploring ideas</text>
-  <text x="64" y="280" fill="#71878a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">status: curious  •  mode: hands-on  •  scope: open-ended</text>
-  <rect x="1005" y="266" width="8" height="17" rx="1" fill="#4cf2b0" opacity=".9"/>
+  <text x="66" y="124" fill="#41dfaa" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" letter-spacing="1">$ IDENTIFY --USER</text>
+  <text x="62" y="218" fill="#e4f2ee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="86" font-weight="700" letter-spacing="5">LICOLER<tspan fill="#50efb3">_</tspan></text>
+  <text x="68" y="254" fill="#80a09a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" letter-spacing="2">PERSONAL DEVELOPER HUB</text>
+
+  <text x="68" y="301" fill="#2c8266" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19">&gt; Exploring technologies...</text>
+  <text x="68" y="301" fill="#54efb3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" clip-path="url(#typed)">&gt; Exploring technologies...</text>
+  <rect x="68" y="322" width="8" height="20" fill="#4be7ae">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+
+  <path d="M68 356h1064" stroke="#214039"/>
+  <text x="68" y="390" fill="#809891" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="1">MODE: HANDS-ON</text>
+  <text x="558" y="390" fill="#809891" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="1">SCOPE: MULTI-STACK</text>
+  <text x="969" y="390" fill="#51dbbb" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="1">BUILD / EXPLORE</text>
+  <path d="M20 88v-20h20M1160 68h20v20M20 342v20h20M1160 362h20v-20" fill="none" stroke="#36ce9b" stroke-width="2" opacity=".7"/>
 </svg>

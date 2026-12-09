@@ -45,6 +45,16 @@ Small preview SVGs are included for these paths so the README renders before the
 
 The trophy card in the README is served by the public `github-profile-trophy.vercel.app` endpoint; it does not need a workflow or secret.
 
+## Local visual assets
+
+| Path | Purpose |
+| --- | --- |
+| `assets/terminal.svg` | Animated terminal header; the text remains readable when animation is unavailable. |
+| `assets/pixel-bot.svg` | Small, locally drawn pixel-art profile mascot. |
+| `assets/tech-stack.svg` | Locally drawn stack badges, limited to technologies confirmed in public repositories. |
+
+The generated-image files start as explicit `DATA PENDING` placeholders. They contain no activity counts and are replaced by the corresponding workflow after its first successful run.
+
 ## Pinned integrations
 
 | Integration | Pinned release | Use |
