@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 180" role="img" aria-labelledby="t d">
+  <title id="t">Contribution snake will appear here</title><desc id="d">Run Refresh Profile Visuals in the Actions tab to generate the dark animation.</desc>
+  <rect width="920" height="180" rx="14" fill="#0d1117" stroke="#253438"/>
+  <text x="32" y="54" fill="#4cf2b0" font-family="monospace" font-size="14">$ snake --animate contributions --dark</text>
+  <text x="32" y="98" fill="#d7e6e2" font-family="monospace" font-size="22">Dark contribution animation is queued.</text>
+  <text x="32" y="132" fill="#809393" font-family="monospace" font-size="14">Run the workflow once to replace this preview card.</text>
+</svg>

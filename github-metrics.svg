@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 180" role="img" aria-labelledby="t d">
+  <title id="t">GitHub metrics will appear here</title><desc id="d">Run Refresh GitHub Metrics in the Actions tab to generate this card.</desc>
+  <rect width="920" height="180" rx="14" fill="#0d1117" stroke="#253438"/>
+  <text x="32" y="54" fill="#4cf2b0" font-family="monospace" font-size="14">$ metrics --refresh</text>
+  <text x="32" y="98" fill="#d7e6e2" font-family="monospace" font-size="22">Waiting for the first GitHub Actions run…</text>
+  <text x="32" y="132" fill="#809393" font-family="monospace" font-size="14">This preview card will be replaced by live account metrics.</text>
+</svg>

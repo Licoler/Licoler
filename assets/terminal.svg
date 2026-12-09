@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 310" role="img" aria-labelledby="title desc">
+  <title id="title">Licoler — Personal Developer Hub</title>
+  <desc id="desc">A dark terminal window with a welcome message and a universal introduction to Licoler's projects.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10191b"/>
+      <stop offset="1" stop-color="#090d10"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" x2="1">
+      <stop stop-color="#4cf2b0" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#31c9d6" stop-opacity=".25"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect x="1" y="1" width="1078" height="308" rx="18" fill="url(#bg)" stroke="#26383b" stroke-width="2"/>
+  <path d="M2 61h1076" stroke="#243437"/>
+  <circle cx="29" cy="31" r="6" fill="#ff6c67"/>
+  <circle cx="51" cy="31" r="6" fill="#ffc85a"/>
+  <circle cx="73" cy="31" r="6" fill="#4cf2b0"/>
+  <text x="540" y="37" text-anchor="middle" fill="#71878a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="1.4">LICOLER / PROFILE README</text>
+
+  <text x="64" y="108" fill="#4cf2b0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">$ ./welcome.sh --profile</text>
+  <text x="64" y="163" fill="#e1f0ec" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="38" font-weight="700" letter-spacing="-1">Hello, I'm <tspan fill="#54f0b6" filter="url(#glow)">Licoler</tspan><tspan fill="#54f0b6">_</tspan></text>
+  <text x="66" y="198" fill="#a6b9b7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">Personal Developer Hub</text>
+  <path d="M64 220h952" stroke="url(#line)" stroke-width="1"/>
+  <text x="64" y="252" fill="#42d9c3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">&gt; learning across stacks  /  building projects  /  exploring ideas</text>
+  <text x="64" y="280" fill="#71878a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">status: curious  •  mode: hands-on  •  scope: open-ended</text>
+  <rect x="1005" y="266" width="8" height="17" rx="1" fill="#4cf2b0" opacity=".9"/>
+</svg>

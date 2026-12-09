@@ -1,0 +1,62 @@
+name: Refresh Profile Visuals
+
+on:
+  schedule:
+    - cron: "47 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-refresh
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: true
+
+      - name: Generate 3D contribution calendar
+        uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: Licoler
+
+      - name: Generate contribution snake
+        uses: Platane/snk@v3.5.0
+        with:
+          github_user_name: Licoler
+          outputs: |
+            assets/github-contribution-grid-snake.svg?color_snake=%234cf2b0&color_dots=%230d1117,%230e4429,%23006d32,%2326a641,%2339d353
+            assets/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%234cf2b0&color_dots=%230d1117,%230e4429,%23006d32,%2326a641,%2339d353
+
+      - name: Generate profile cards
+        uses: seijikohara/profile-cards-action@v1.0.0
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          username: Licoler
+          cards: overview,languages,contributions
+          layout: combined
+          output-dir: assets/profile-cards
+          themes: light,dark
+          palette: green
+          mono-font: Roboto Mono
+          commit: false
+
+      - name: Commit generated visuals
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile-3d-contrib assets/github-contribution-grid-snake.svg assets/github-contribution-grid-snake-dark.svg assets/profile-cards
+          if git diff --cached --quiet; then
+            echo "No generated profile visuals changed."
+            exit 0
+          fi
+          git commit -m "chore(profile): refresh generated visuals [skip ci]"
+          git push
